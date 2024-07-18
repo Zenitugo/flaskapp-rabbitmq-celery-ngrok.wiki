@@ -1,6 +1,6 @@
 ## Table of Contents
-- [Introduction](#introduction)
-- [Prerequisites](#prerequisites)
+- [Introduction](introduction)
+- [Prerequisites](prerequisites)
 - [Setting Up the Development Environment](#setting-up-the-development-environment)
 - [Creating the GitHub App](#creating-the-github-app)
 - [Bot Development](#bot-development)
